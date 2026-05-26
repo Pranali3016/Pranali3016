@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Pranali Hagare 👋
 
-<!--
-**Pranali3016/Pranali3016** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 About Me
 
-Here are some ideas to get you started:
+- 🎓 BE in Artificial Intelligence & Data Science (CGPA: 8.19)
+- 📄 IEEE International Conference Published Researcher (2024)
+- 🏛️ Government of India Copyright Holder
+- 🔭 Currently building GenAI + ML projects daily
+- 🌱 Learning LLMs, LangChain, and RAG from scratch
+- 💡 Strong in Python, Deep Learning, LSTM, EDA, SQL
+- 📍 Pune, Maharashtra, India
+- 📩 Open to ML Engineer / Data Scientist / AI Engineer roles / Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Projects
+
+**🤟 Indian Sign Language Interpreter**
+- LSTM-based gesture recognition · 96.25% accuracy
+- Tools: TensorFlow, OpenCV, Mediapipe, NumPy, scikit-learn
+- Published at IEEE MITADTSoCiCon 2024
+
+**🌾 Agriculture Production Optimization Engine**
+- KMeans Clustering + Logistic Regression · 88% accuracy
+- Tools: NumPy, Pandas, Matplotlib, Seaborn, Ipywidgets
+
+
+---
+
+### 🛠️ Skills
+
+**Languages:** Python · SQL
+**ML/DL:** Supervised Learning · Unsupervised Learning · ANN · CNN · LSTM · RNN
+**GenAI:** LLMs · LangChain · RAG · Prompt Engineering (learning)
+**Libraries:** NumPy · Pandas · Matplotlib · Seaborn 
+**Other:** EDA · Feature Engineering · OOP · NLP
+
+---
+
+### 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/pranali-hagare
+- Email: pranalihagare@gmail.com
